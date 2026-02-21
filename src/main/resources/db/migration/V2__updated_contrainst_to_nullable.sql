@@ -1,0 +1,8 @@
+ALTER TABLE merchant_activities
+    ALTER COLUMN event_timestamp DROP NOT NULL,
+    ALTER COLUMN product DROP NOT NULL,
+    ALTER COLUMN event_type DROP NOT NULL,
+    ALTER COLUMN amount DROP NOT NULL,
+    ALTER COLUMN status DROP NOT NULL,
+    ALTER COLUMN channel DROP NOT NULL,
+    ALTER COLUMN merchant_tier DROP NOT NULL;
